@@ -1,5 +1,6 @@
-# Welcome to the ProjectCurie wiki!
-
+<p align="center">
+  <img src="https://github.com/CMPUT301W21T08/ProjectCurie/blob/main/imgs/brand.png" width="300" />
+</p>
 
 ## Part 2
 * [Product Backlog](https://github.com/CMPUT301W21T08/ProjectCurie/wiki/Backlog1)
