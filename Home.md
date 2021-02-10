@@ -1,4 +1,4 @@
-# Welcome to the ProjectCurie Wiki!
+# Our Team:
 
 <table role="table">
   <thead>
@@ -38,7 +38,7 @@
 * Glossary and Information Sources
 
 
-# part 4
+# Part 4
 * Product Backlog
 * User Interface Mockup
 * Storyboard Sequences
