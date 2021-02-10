@@ -2,7 +2,7 @@
 
 
 ## Part 2
-* Product Backlog
+* [Product Backlog](https://github.com/CMPUT301W21T08/ProjectCurie/wiki/Backlog1)
 * User Interface Mockup
 * Storyboard Sequences
 * Object-Oriented Analysis
