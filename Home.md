@@ -8,7 +8,7 @@
       <th align="center"><a href="https://github.com/klydep">Klyde Pausang</a></th>
       <th align="center"><a href="https://github.com/MitchLabrek">Mitchell Labrecque</a></th>
       <th align="center"><a href="https://github.com/PaulCleofas">Paul Christian Cleofas</a></th>
-      <th align="center"><a href="https://github.com/lospub">Junyao Cui</a></th>
+      <th align="center"><a href="https://github.com/Miskol23">Bo Cen</a></th>
     </tr>
   </thead>
   <tbody>
@@ -18,7 +18,7 @@
       <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/53328468?s=400&v=4" alt=""></a></td>
       <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/46836902?s=400&u=ea52be97927722302facd9e891ad75e02054db08&v=4" alt=""></a></td>
       <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/36658527?s=400&v=4" alt=""></a></td>
-      <td align="center"><a href="wiki/"><img src="https://avatars2.githubusercontent.com/u/46499400?s=400&amp;v=4" alt=""></a></td>
+      <td align="center"><a href="wiki/"><img src="https://avatars.githubusercontent.com/u/53189475?s=400&v=4" alt=""></a></td>
     </tr>
   </tbody>
 </table>
