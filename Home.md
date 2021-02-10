@@ -1,4 +1,6 @@
-<p align="center">
+# Welcome to the ProjectCurie Wiki!
+
+<p align="left">
   <img src="https://github.com/CMPUT301W21T08/ProjectCurie/blob/main/imgs/brand.png" width="300" />
 </p>
 
