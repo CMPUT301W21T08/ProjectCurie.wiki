@@ -1,6 +1,5 @@
 # Welcome to the ProjectCurie Wiki!
 
-# Our Team:
 <table role="table">
   <thead>
     <tr>
