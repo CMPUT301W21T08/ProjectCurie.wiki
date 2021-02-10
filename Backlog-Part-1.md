@@ -1,5 +1,3 @@
-# Product Backlog Part 1
-
 #### Total Story Points: 130
 #### Story Points Completed: 0
 #### Story Points Remaining: 130
