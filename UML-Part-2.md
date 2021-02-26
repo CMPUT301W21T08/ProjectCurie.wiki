@@ -1,1 +1,1 @@
-## TODO: UML Part 2
+![](https://github.com/CMPUT301W21T08/ProjectCurie/blob/main/imgs/UMLPart2.png)
