@@ -24,7 +24,7 @@
 </table>
 
 # Part 2
-* [Product Backlog](https://github.com/CMPUT301W21T08/ProjectCurie/wiki/Backlog-Part-1)
+* [Product Backlog](https://github.com/CMPUT301W21T08/ProjectCurie/wiki/Backlog-Part-2)
 * [User Interface Mockup](https://github.com/CMPUT301W21T08/ProjectCurie/wiki/UI-Mockup-Part-2)
 * [Storyboard Sequences](https://github.com/CMPUT301W21T08/ProjectCurie/wiki/Storyboard-Part-2)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W21T08/ProjectCurie/wiki/UML-Part-2)
