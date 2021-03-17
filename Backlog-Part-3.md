@@ -8,8 +8,8 @@
 |:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
 | US 01.01.01 |Publish experiments with a description, a region, & min number of trials            | 5          |MEDIUM|Complete  |P3        |
 | US 01.02.01 |Experiments can be unpublished (deleted)                                            | 3          |LOW   |Incomplete|          |
-| US 01.03.01 |Can end an experiment, preventing updates while leaving results open to the public  | 4          |MEDIUM|Incomplete|          |
-| US 01.04.01 |Let users subscribe to an experiment they wish to participate in                    | 8          |HIGH  |Incomplete|          |
+| US 01.03.01 |Can end an experiment, preventing updates while leaving results open to the public  | 4          |MEDIUM|Incomplete|P3        |
+| US 01.04.01 |Let users subscribe to an experiment they wish to participate in                    | 8          |HIGH  |Incomplete|P3        |
 | US 01.05.01 |Let users execute trials for an experiment and upload them to the experiment        | 5          |MEDIUM|Incomplete|P3        |
 | US 01.04.01 |Let experiment owners ignore certain experimenter's results                         | 5          |MEDIUM|Incomplete|          |
 | US 01.05.01 |Show & maintain statistics (quartiles, median, mean, stdev) for all experiments     | 5          |MEDIUM|Incomplete|P3        |
@@ -20,7 +20,7 @@
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Assignment|
 |:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
 | US 02.01.01 |Allow experimenters to ask questions about an experiment                            | 6          |MEDIUM|Complete  |P3        |
-| US 02.02.01 |Allow both experimenters & owners to reply to questions about an experiment         | 6          |HIGH  |Incomplete|          |
+| US 02.02.01 |Allow both experimenters & owners to reply to questions about an experiment         | 6          |HIGH  |Incomplete|P3        |
 | US 02.03.01 |Let users browse questions and replies about an experiment                          | 6          |MEDIUM|Incomplete|P3        |
 
 ### QR Codes
