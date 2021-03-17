@@ -1,4 +1,4 @@
-#### Total Story Points: 130
+#### Total Story Points: 125
 #### Story Points Completed: 21
 #### Story Points Remaining: 109
 
@@ -14,13 +14,13 @@
 | US 01.04.01 |Let experiment owners ignore certain experimenter's results                         | 5          |MEDIUM|Incomplete|          |
 | US 01.05.01 |Show & maintain statistics (quartiles, median, mean, stdev) for all experiments     | 5          |MEDIUM|Incomplete|P3        |
 | US 01.06.01 |For each experiment, show histograms for the results of trials                      | 8          |HIGH  |Incomplete|          |
-| US 01.07.01 |For each experiment, show plots of the results of trials over time                  | 9          |HIGH  |Incomplete|          |
+| US 01.07.01 |For each experiment, show plots of the results of trials over time                  | 6          |MEDIUM|Incomplete|          |
 
 ### Questions
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Assignment|
 |:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
 | US 02.01.01 |Allow experimenters to ask questions about an experiment                            | 6          |MEDIUM|Complete  |P3        |
-| US 02.02.01 |Allow both experimenters & owners to ask to reply to questions about an experiment  | 8          |HIGH  |Incomplete|          |
+| US 02.02.01 |Allow both experimenters & owners to reply to questions about an experiment         | 6          |HIGH  |Incomplete|          |
 | US 02.03.01 |Let users browse questions and replies about an experiment                          | 6          |MEDIUM|Incomplete|P3        |
 
 ### QR Codes
