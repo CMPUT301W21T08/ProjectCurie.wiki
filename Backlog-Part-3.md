@@ -1,6 +1,6 @@
 #### Total Story Points: 123
-#### Story Points Completed: 28
-#### Story Points Remaining: 95
+#### Story Points Completed: 33
+#### Story Points Remaining: 90
 
 
 ### Experiment
@@ -10,7 +10,7 @@
 | US 01.02.01 |Experiments can be unpublished (deleted)                                            | 3          |LOW   |Incomplete|          |
 | US 01.03.01 |Can end an experiment, preventing updates while leaving results open to the public  | 4          |MEDIUM|Incomplete|P3        |
 | US 01.04.01 |Let users subscribe to an experiment they wish to participate in                    | 6          |MEDIUM|Incomplete|P3        |
-| US 01.05.01 |Let users execute trials for an experiment and upload them to the experiment        | 5          |MEDIUM|Incomplete|P3        |
+| US 01.05.01 |Let users execute trials for an experiment and upload them to the experiment        | 5          |MEDIUM|Complete  |P3        |
 | US 01.04.01 |Let experiment owners ignore certain experimenter's results                         | 5          |MEDIUM|Incomplete|          |
 | US 01.05.01 |Show & maintain statistics (quartiles, median, mean, stdev) for all experiments     | 5          |MEDIUM|Incomplete|P3        |
 | US 01.06.01 |For each experiment, show histograms for the results of trials                      | 8          |HIGH  |Incomplete|          |
