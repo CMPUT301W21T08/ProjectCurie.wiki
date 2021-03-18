@@ -1,6 +1,6 @@
-#### Total Story Points: 127
+#### Total Story Points: 130
 #### Story Points Completed: 65
-#### Story Points Remaining: 76
+#### Story Points Remaining: 65
 
 
 ### Experiment
