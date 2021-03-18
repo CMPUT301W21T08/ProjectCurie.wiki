@@ -36,6 +36,9 @@
 | US 04.01.01 |Users have a profile with a unique username and their contact information           | 3          |LOW   |Complete  |P3        |
 | US 04.02.01 |Users can edit the contact information in their profile                             | 4          |MEDIUM|Complete  |P3        |
 | US 04.03.01 |Users can retrieve and show the profile of a presented username                     | 3          |LOW   |Incomplete|P3        |
+| US 04.04.01 |Users do not need to log into the application using a username and password         | 3          |LOW   |Complete  |P3        |
+
+
 
 ### Searching
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Assignment|
