@@ -1,5 +1,5 @@
 #### Total Story Points: 127
-#### Story Points Completed: 50
+#### Story Points Completed: 65
 #### Story Points Remaining: 76
 
 
