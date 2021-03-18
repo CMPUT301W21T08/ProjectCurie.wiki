@@ -11,17 +11,17 @@
 | US 01.03.01 |Can end an experiment, preventing updates while leaving results open to the public  | 4          |MEDIUM|Complete  |P3        |
 | US 01.04.01 |Let users subscribe to an experiment they wish to participate in                    | 6          |MEDIUM|Complete  |P3        |
 | US 01.05.01 |Let users execute trials for an experiment and upload them to the experiment        | 6          |MEDIUM|Complete  |P3        |
-| US 01.04.01 |Let experiment owners ignore certain experimenter's results                         | 5          |MEDIUM|Incomplete|          |
-| US 01.05.01 |Show & maintain statistics (quartiles, median, mean, stdev) for all experiments     | 7          |MEDIUM|Incomplete|P3        |
-| US 01.06.01 |For each experiment, show histograms for the results of trials                      | 8          |HIGH  |Incomplete|          |
-| US 01.07.01 |For each experiment, show plots of the results of trials over time                  | 6          |MEDIUM|Incomplete|          |
+| US 01.04.01 |Let experiment owners ignore certain experimenter's results                         | 5          |MEDIUM|Incomplete|P4        |
+| US 01.05.01 |Show & maintain statistics (quartiles, median, mean, stdev) for all experiments     | 7          |MEDIUM|Incomplete|P4        |
+| US 01.06.01 |For each experiment, show histograms for the results of trials                      | 8          |HIGH  |Incomplete|P4        |
+| US 01.07.01 |For each experiment, show plots of the results of trials over time                  | 6          |MEDIUM|Incomplete|P4        |
 
 ### Questions
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Assignment|
 |:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
 | US 02.01.01 |Allow experimenters to ask questions about an experiment                            | 6          |MEDIUM|Complete  |P3        |
-| US 02.02.01 |Allow both experimenters & owners to reply to questions about an experiment         | 6          |HIGH  |Incomplete|P3        |
-| US 02.03.01 |Let users browse questions and replies about an experiment                          | 6          |MEDIUM|Incomplete|P3        |
+| US 02.02.01 |Allow both experimenters & owners to reply to questions about an experiment         | 6          |MEDIUM|Complete  |P3        |
+| US 02.03.01 |Let users browse questions and replies about an experiment                          | 6          |MEDIUM|Complete  |P3        |
 
 ### QR Codes
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Assignment|
@@ -35,7 +35,7 @@
 |:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
 | US 04.01.01 |Users have a profile with a unique username and their contact information           | 3          |LOW   |Complete  |P3        |
 | US 04.02.01 |Users can edit the contact information in their profile                             | 4          |MEDIUM|Complete  |P3        |
-| US 04.03.01 |Users can retrieve and show the profile of a presented username                     | 3          |LOW   |Incomplete|P3        |
+| US 04.03.01 |Users can retrieve and show the profile of a presented username                     | 3          |LOW   |Incomplete|P4        |
 | US 04.04.01 |Users do not need to log into the application using a username and password         | 3          |LOW   |Complete  |P3        |
 
 
@@ -50,6 +50,6 @@
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Assignment|
 |:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
 | US 06.01.01 |Owners may specify whether or not a Geo-location is required for trials             | 2          |LOW   |Complete  |P3        |
-| US 06.02.01 |Experimenters can add Geo-location to experimental trials that need it              | 4          |MEDIUM|Incomplete|P3        |
+| US 06.02.01 |Experimenters can add Geo-location to experimental trials that need it              | 4          |MEDIUM|Incomplete|P4        |
 | US 06.03.01 |Experimenters will be warned about geo-location trials                              | 2          |LOW   |complete  |P3        |
-| US 06.04.01 |Users can see a map of geo-locations of all geo-location enabled experiments        | 4          |MEDIUM|Incomplete|          |
+| US 06.04.01 |Users can see a map of geo-locations of all geo-location enabled experiments        | 4          |MEDIUM|Incomplete|P4        |
