@@ -30,11 +30,10 @@
 * [Object-Oriented Analysis](https://github.com/CMPUT301W21T08/ProjectCurie/wiki/UML-Part-2)
 
 # Part 3
-* Product Backlog
-* User Interface Mockup
-* Storyboard Sequences
-* Object-Oriented Analysis
-* Glossary and Information Sources
+* [Product Backlog](https://github.com/CMPUT301W21T08/ProjectCurie/wiki/Backlog-Part-3)
+* [User Interface Mockup](https://github.com/CMPUT301W21T08/ProjectCurie/wiki/UI-Mockup-Part-3)
+* [Storyboard Sequences](https://github.com/CMPUT301W21T08/ProjectCurie/wiki/Storyboard-Part-3)
+* [Object-Oriented Analysis](https://github.com/CMPUT301W21T08/ProjectCurie/wiki/UML-Part-3)
 
 
 # Part 4
