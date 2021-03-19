@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W21T08/ProjectCurie/blob/main/imgs/StoryBoardPart2.png)
+![Part 2 Storyboard](https://github.com/CMPUT301W21T08/ProjectCurie/blob/main/imgs/StoryBoardPart2.png)
