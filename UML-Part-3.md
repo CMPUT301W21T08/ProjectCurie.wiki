@@ -1,0 +1,1 @@
+![Part 3 UML](https://github.com/CMPUT301W21T08/ProjectCurie/blob/main/imgs/ProjectPart3UML.png)
