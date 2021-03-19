@@ -1,0 +1,1 @@
+![Part 3 UI Mockup](https://github.com/CMPUT301W21T08/ProjectCurie/blob/main/imgs/UIMockupPart3.png)
