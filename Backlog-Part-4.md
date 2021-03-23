@@ -1,6 +1,6 @@
 #### Total Story Points: 130
-#### Story Points Completed: 84
-#### Story Points Remaining: 46
+#### Story Points Completed: 90
+#### Story Points Remaining: 40
 
 
 ### Experiment
@@ -14,7 +14,7 @@
 | US 01.04.01 |Let experiment owners ignore certain experimenter's results                         | 5          |MEDIUM|Incomplete|P4        |
 | US 01.05.01 |Show & maintain statistics (quartiles, median, mean, stdev) for all experiments     | 7          |MEDIUM|Complete  |P4        |
 | US 01.06.01 |For each experiment, show histograms for the results of trials                      | 8          |HIGH  |Complete  |P4        |
-| US 01.07.01 |For each experiment, show plots of the results of trials over time                  | 6          |MEDIUM|Incomplete|P4        |
+| US 01.07.01 |For each experiment, show plots of the results of trials over time                  | 6          |MEDIUM|Complete  |P4        |
 
 ### Questions
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Assignment|
