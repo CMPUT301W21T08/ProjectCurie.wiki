@@ -1,6 +1,6 @@
 #### Total Story Points: 130
-#### Story Points Completed: 90
-#### Story Points Remaining: 40
+#### Story Points Completed: 118
+#### Story Points Remaining: 12
 
 
 ### Experiment
@@ -26,9 +26,9 @@
 ### QR Codes
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Assignment|
 |:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
-| US 03.01.01 |Experimenters can generate & print QR codes for recording a result of an experiment | 10         |HIGH  |Incomplete|P4        |
-| US 03.02.01 |Users can scan QR codes to record the result of a trial to which they are subscribed| 9          |HIGH  |Incomplete|P4        |
-| US 03.03.01 |Experimenters can register any bar code to act as a specific experiment result      | 9          |HIGH  |Incomplete|P4        |
+| US 03.01.01 |Experimenters can generate & print QR codes for recording a result of an experiment | 10         |HIGH  |Complete  |P4        |
+| US 03.02.01 |Users can scan QR codes to record the result of a trial to which they are subscribed| 9          |HIGH  |Complete  |P4        |
+| US 03.03.01 |Experimenters can register any bar code to act as a specific experiment result      | 9          |HIGH  |Complete  |P4        |
 
 ### User Profile
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Assignment|
