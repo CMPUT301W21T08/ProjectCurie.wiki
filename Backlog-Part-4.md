@@ -1,6 +1,6 @@
 #### Total Story Points: 130
-#### Story Points Completed: 126
-#### Story Points Remaining: 4
+#### Story Points Completed: 130
+#### Story Points Remaining: 0
 
 
 ### Experiment
@@ -52,4 +52,4 @@
 | US 06.01.01 |Owners may specify whether or not a Geo-location is required for trials             | 2          |LOW   |Complete  |P3        |
 | US 06.02.01 |Experimenters can add Geo-location to experimental trials that need it              | 4          |MEDIUM|Complete  |P3        |
 | US 06.03.01 |Experimenters will be warned about geo-location trials                              | 2          |LOW   |complete  |P3        |
-| US 06.04.01 |Users can see a map of geo-locations of all geo-location enabled experiments        | 4          |MEDIUM|Incomplete|P4        |
+| US 06.04.01 |Users can see a map of geo-locations of all geo-location enabled experiments        | 4          |MEDIUM|Complete  |P4        |
